@@ -1,0 +1,5 @@
+# oskasand22/docker-stacks
+.env
+data/
+*.swo
+tmp/
